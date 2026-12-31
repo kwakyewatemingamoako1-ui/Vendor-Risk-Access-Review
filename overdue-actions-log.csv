@@ -1,0 +1,7 @@
+Action ID,Source,Item,Owner (Role),Original Due Date,Days Overdue,Aging Bucket,Escalation Level,Next Step,Status,Date Closed
+OA-01,Vendor,SecureShred BAA renewal (V-10),Office Administrator,2026-11-28,21,8-30 days,Practice Manager,Call the account manager and ask for the signed copy this week,Open,
+OA-02,Vendor,ClearClaim Billing signed BAA (V-04),Practice Manager,2026-12-07,12,8-30 days,Practice Manager,Chase daily and keep new patient files on hold until it is signed,Open,
+OA-03,Vendor,ClearChart proof of MFA for support staff (V-01),MSP IT Lead,2026-12-10,9,8-30 days,Owner,Ask the account manager for a settings screenshot or letter,Open,
+OA-04,Vendor,SecureFax finished questionnaire (V-09),Referral Coordinator,2026-12-17,2,1-7 days,Owner,Send a reminder and offer a short call to finish it together,Open,
+OA-05,Access,Confirm leaver checklist is in use for new starters and leavers,Practice Manager,2026-12-18,1,1-7 days,Owner,Sign the checklist and file it with the access review,Open,
+OA-06,Vendor,Locked shred bins delivered and in use (V-10),Office Administrator,2026-12-18,1,1-7 days,Owner,Confirm delivery date with SecureShred,Open,

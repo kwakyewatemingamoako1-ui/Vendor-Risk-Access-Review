@@ -1,0 +1,13 @@
+Review Quarter,System,User (Fictional),Role / Department,Access Level,Privileged? (Y/N),Manager Reviewer (Role),Decision,Reason,Ticket,Date Actioned,Status,Notes
+2026-Q4,Cloud EHR,j.doe (fictional),Registered Nurse / Clinical,Standard,N,Nurse Manager,Keep,Access matches daily clinical work,,2026-12-15,Complete,MFA enrolment still to finish in January
+2026-Q4,Cloud EHR,a.smith (fictional),Former medical assistant,Standard,N,Nurse Manager,Remove,Left the clinic in October and account was still active,TKT-101,2026-12-15,Complete,Account disabled the same day and login history checked
+2026-Q4,Microsoft 365,a.smith (fictional),Former medical assistant,Standard,N,Practice Manager,Remove,Same leaver as above and mailbox was still open,TKT-101,2026-12-15,Complete,Mailbox converted to shared and licence removed
+2026-Q4,Cloud EHR,k.brown (fictional),Former front-desk staff,Standard,N,Practice Manager,Remove,Left in September and account was never closed,TKT-102,2026-12-15,Complete,No logins found after the leaving date
+2026-Q4,Microsoft 365,frontdesk.shared (fictional),Shared front-desk login,Standard,N,Practice Manager,Remove,Four people used one login so actions could not be traced,TKT-103,2026-12-16,Complete,Each front-desk user now has a named account
+2026-Q4,Billing system,m.lee (fictional),Billing Specialist,Admin,Y,Practice Manager,Modify,Admin rights are not needed for daily billing work,TKT-104,2026-12-16,Complete,Downgraded to Standard and export rights removed
+2026-Q4,Cloud EHR,s.patel (fictional),Medical Assistant,Standard plus reports,N,Nurse Manager,Modify,Could export full patient lists and does not need that,TKT-105,2026-12-16,Complete,Report export turned off for this role
+2026-Q4,Microsoft 365,t.nguyen (fictional),Referral Coordinator,SharePoint site owner,Y,Practice Manager,Modify,Could change sharing settings for the whole clinic site,TKT-106,2026-12-17,Complete,Changed to member access and external sharing locked down
+2026-Q4,Microsoft 365,r.patel (fictional),MSP IT Support,Global Admin,Y,Practice Manager,Keep,Needed for support work and MFA is enforced,,2026-12-15,Complete,Break-glass account tested and logged
+2026-Q4,Cloud EHR,d.wilson (fictional),Physician,EHR Admin,Y,Practice Manager,Keep,Clinical lead for EHR settings and MFA is on,,2026-12-15,Complete,Only clinic staff member with EHR Admin
+2026-Q4,Cloud EHR,l.garcia (fictional),Front-desk staff,Standard,N,Practice Manager,Keep,Sees scheduling and demographics only,,2026-12-16,Complete,Clinical notes are hidden from this role
+2026-Q4,Billing system,c.johnson (fictional),Billing Specialist,Standard,N,Practice Manager,Keep,Access matches the job,,2026-12-16,Complete,No payment card data stored in the system
